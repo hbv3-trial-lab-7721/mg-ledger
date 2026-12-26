@@ -1,0 +1,2 @@
+# mg-ledger
+lab: ledger
